@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.pytest_cache/
+.DS_Store
+data/fer2013/
+data/synthetic/
+models/*.keras
+models/*.h5
+models/*.joblib
+output/
